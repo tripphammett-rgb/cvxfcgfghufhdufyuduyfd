@@ -1,0 +1,6 @@
+{
+  "name": "Recess Arcade",
+  "description": "Unblocked HTML5 games portal powered by a JSON catalog so new titles can be added without editing the main codebase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
